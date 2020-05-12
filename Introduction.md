@@ -35,6 +35,15 @@ Obviously, one has to know basic JavaScript programming fundamentals (Objects, A
 
 React put everything in the user interface into a self-contained component that really organizes the application. In the figure above we have an application a basic Todo App similar to what we will be building. We can see the different components that are outlined. The search component, the todo-list component, the todo component, the add-todo components. All these cited components are wrapped in the todo-app component.
 
+# React State
+
+We mentioned that components can have a state. A state is just an object which contains property/value that determines how the component behaves and renders. An example of a component's state is shown in the following example :
+
+> state = {
+>    title: 'xxxx',
+>    body: 'xxxx',
+>    isFeatured: true
+> }
 
 
 
