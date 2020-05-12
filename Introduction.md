@@ -37,7 +37,7 @@ React put everything in the user interface into a self-contained component that 
 
 # React State
 
-We mentioned that components can have a state. A state is just an object which contains property/value that determines how the component behaves and renders. An example of a component's state is shown in the following example :
+We mentioned that components can have a state. A state is just an object which contains property/value that determines how the component behaves and renders. Here is an example of a state of a simple **post** component.
 
 ```js
 state = { 
@@ -46,7 +46,7 @@ state = {
     isFeatured: true
 }
 ```
-
+The post has a `title`, a `body`, a `isFeatured`. We can render this data out, we can also choose to render the post component differently depending on the value of a `isFeatured` state property for instance
 
 
 
