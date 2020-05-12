@@ -10,4 +10,27 @@ React is the most popular front-end framework in the industry for now.
 
 # Why use React
 
-Javascript allows as to interact with the DOM 
+Javascript allows us to interact with the DOM to create and manipulate user interface elements. But writing applications with vanilla JavaScript, we end up writing a lot more code, it is tedious and difficult to do simple things that can be done using libraries or frameworks.
+
+React makes it very easy to build complex front-end projects. React is also very organized and uses self-contained independent components that have their own state allowing us to build an interactive user interface.
+
+With React, we don't manipulate the actual browser DOM. We manipulate Virtual DOM. That allows us to only manipulate and change what needs to be changed as opposed to the whole page.
+
+React also use a syntax called JSX which allows us to use HTML markup right inside of JavaScript code.
+
+Finally, React makes it easy to work with teams because it is organized and everyone can be on the same page, and different developers can work on different components.
+
+# What to know before learning React?
+
+Obviously, one has to know basic JavaScript programming fundamentals (Objects, Arrays, Conditionals). It may also help to know ES6 features such as :
+* Classes
+* Destructuring
+* High order array methods (forEach, map, filter)
+* Arrow Functions
+* Fetch API & Promises
+
+# Thinking in Components
+
+![React components represented](https://coursework.vschool.io/content/images/size/w2000/2017/09/wireframe_deconstructed.png)
+
+
