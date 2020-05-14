@@ -49,11 +49,24 @@ state = {
 ```
 The post has a `title`, a `body`, a `isFeatured`. We can render this data out, we can also choose to render the post component differently depending on the value of a `isFeatured` state property for instance. We can also have events that can dynamically change the state and it will automatically reflect on the user interface.
 
-Sometimes, though we need _`application-level`_ state, and it is data we want to share with multiple components. To handle this requirement, we have state manager called redux but React also has its own context API to handle that.
+Sometimes, though we need _`application-level`_ state, and it is data we want to share with multiple components. To handle this requirement, we have a _state manager_ called redux but React also has its own context API to handle that.
 
 # Create-React-App
 
+To get started React offers a tool called **_`create-react-app`_** which is a CLI (Command Line Interface) tool to create for creating react applications
 
+**_`create-react-app`_** uses webpack which is a module bundler that bundles javascript files among other things.
+
+**_`create-react-app`_** also comes bundled with a development server with hot reload that reload the server every time we make a change to the application files.
+
+Finally **_`create-react-app`_** comes with a build tool that allows us to compile the code that can be load and render by the browser just by typing **`npm run build`**
+
+# Anatomy of a Component
+
+There are several types of components in the React world. We have:
+
+* Function Components: They are literally JavaScript functions. They take a single **`props`** as an argument with data and return React element.
+* ES6 Class Components: They are Java
 
 
 
