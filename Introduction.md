@@ -18,11 +18,12 @@ With React, we don't manipulate the actual browser DOM. We manipulate Virtual DO
 
 React also use a syntax called JSX which allows us to use HTML markup right inside of JavaScript code.
 
-Finally, React makes it easy to work with teams because it is organized and everyone can be on the same page, and different developers can work on different components.
+Finally, React makes it easy to work with teams because it is organized and every developer can be on the same page, working on different components at the same time.
 
 # What to know before learning React?
 
 Obviously, one has to know basic JavaScript programming fundamentals (Objects, Arrays, Conditionals). It may also help to know ES6 features such as :
+
 * Classes
 * Destructuring
 * High order array methods (forEach, map, filter)
@@ -46,7 +47,13 @@ state = {
     isFeatured: true
 }
 ```
-The post has a `title`, a `body`, a `isFeatured`. We can render this data out, we can also choose to render the post component differently depending on the value of a `isFeatured` state property for instance
+The post has a `title`, a `body`, a `isFeatured`. We can render this data out, we can also choose to render the post component differently depending on the value of a `isFeatured` state property for instance. We can also have events that can dynamically change the state and it will automatically reflect on the user interface.
+
+Sometimes, though we need _`application-level`_ state, and it is data we want to share with multiple components. To handle this requirement, we have state manager called redux but React also has its own context API to handle that.
+
+# Create-React-App
+
+
 
 
 
